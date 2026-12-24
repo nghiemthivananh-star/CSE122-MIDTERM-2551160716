@@ -1,0 +1,195 @@
+/* Bài thi CSE122: viết CSS tại đây. */
+header {
+  background-color: #f8f9fa;
+  padding: 20px;
+  text-align: center;
+  justify-content: space-between;
+  display: flex;
+  align-items: center;
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+nav a {
+  color: black;
+  text-decoration: none;
+}
+
+#hero {
+  position: relative;
+  heigh: 400px;
+  width: 100%;
+  margin: 0;
+}
+
+#hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+#hero div {
+  position: absolute;
+  top: 50%;
+  left: 10%;
+  transform: translateY(-50%);
+  color: #f8f9fa;
+}
+
+#hero button {
+  background-color: #045820;
+  color: #f8f9fa;
+  border: 10px;
+  border-radius: 10px;
+  width: 300px;
+  height: 50px;
+}
+
+#hero button a {
+  text-decoration: none;
+  color: #f8f9fa;
+}
+
+#hero h1 {
+  color: #f8f9fa;
+}
+#hero p {
+  color: #f8f9fa;
+}
+
+#catalog {
+  padding: 30px, 5%;
+  text-align: center;
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+}
+.card img {
+  height: 400px;
+  width: 460px;
+  object-fit: cover;
+}
+
+.card price {
+  display: block;
+  font-size: 18px;
+  color: green;
+  text-align: left;
+  font-weight: bold;
+  margin: 10px 0;
+}
+.card button {
+  background-color: green;
+  color: #ddd;
+  border: #ddd;
+  border-radius: 10px;
+  height: 50px;
+  width: 460px;
+}
+
+#cart {
+  position: static;
+  background-color: #f9f6f6;
+  border: white;
+  border-radius: 10px;
+  margin: 20px;
+}
+
+#cart table {
+  text-align: center;
+}
+
+#cart h2 {
+  color: green;
+}
+
+#cart th,
+#cart td {
+  padding: 12px 8px;
+}
+.booking {
+  display: grid;
+  grid-template-columns: 7fr 5fr;
+  gap: 16px;
+  padding: 24px 10%;
+}
+#checkout {
+  position: static;
+  background-color: #f9f6f6;
+  border: white;
+  border-radius: 10px;
+  margin: 20px;
+}
+
+#checkout h2 {
+  color: green;
+}
+#checkout form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#checkout input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+#checkout button {
+  background-color: green;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.header-cart a {
+  text-decoration: none;
+  color: green;
+  font-weight: bold;
+}
+#contact {
+  background-color: green;
+  position: static;
+}
+
+#contact ul {
+  list-style-type: none;
+  margin: 20px;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 400px;
+}
+#contact li {
+  margin: 20px;
+  color: #ddd;
+  font-weight: bold;
+}
+#contact p {
+  margin: 20px;
+  color: #ddd;
+  text-align: center;
+}
